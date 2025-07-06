@@ -89,6 +89,12 @@ docker service ls
 
 docker run --net host -ti jpetazzo/ngrok https 10.0.3.3:8000
 
+Pipeline
+A set of automated steps to bulls, test, and deploy code. It defines the flow from code commit to production deployment, often consisting of multiple stages (build test Cepicy)
+
+Docker Hub
+A coud-based registry service by Docker where users can find, share, store, and manage Docker container Images
+
 Node 2* last ngrok
 [10.0.3.5](http://10.0.3.5:8000/)
 COPY
